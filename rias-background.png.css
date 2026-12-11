@@ -1,0 +1,65 @@
+/**
+ * @name Rias Gremory
+ * @author VORDEX
+ * @description Dark Crimson Anime Theme
+ */
+
+:root {
+    --background-primary: #100609;
+    --background-secondary: #190910;
+    --background-secondary-alt: #210b14;
+    --background-tertiary: #0b0508;
+    --background-floating: #190910;
+    --channeltextarea-background: #210b14;
+
+    --brand-experiment: #a31332;
+    --brand-experiment-560: #c51b42;
+
+    --text-normal: #f2dce2;
+    --text-muted: #a9828d;
+    --header-primary: #ffffff;
+
+    --interactive-normal: #d7a0ae;
+    --interactive-hover: #ff456b;
+    --interactive-active: #ff174d;
+}
+
+body {
+    background: #100609;
+}
+
+[class*="guilds"] {
+    background: #0b0508;
+}
+
+[class*="sidebar"] {
+    background: #15070d;
+}
+
+[class*="chatContent"] {
+    background: #100609;
+}
+
+[class*="channelTextArea"] {
+    background: #210b14;
+    border: 1px solid #64152d;
+    border-radius: 12px;
+}
+
+[class*="modeSelected"] {
+    background: #64152d !important;
+}
+
+button {
+    border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #8f1839;
+    border-radius: 10px;
+}
+
+[class*="mention"] {
+    background: #64152d;
+    color: #ffb4c5;
+}
